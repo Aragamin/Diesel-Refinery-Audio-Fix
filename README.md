@@ -2,6 +2,8 @@
 
 A UE4SS mod for **The Last Caretaker** that reduces the diesel refinery's loud intake sound when it draws organic material into the column. The default multiplier is **0.1**, one tenth of the game's original input gain for this sound.
 
+![The Caretaker beside a diesel refinery loaded with organic material](Diesel_Ref_Audio_Fix.png)
+
 ## Installation
 
 1. Install a compatible version of UE4SS. The fix was tested on The Last Caretaker `0.11.0.655540` (Steam build `27024100`) with UE4SS `4.0.0` (`30afe5ff`). [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS)
